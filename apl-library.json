@@ -1,0 +1,20 @@
+{
+  "name": "mqtt_house",
+  "package": "mqtt-house",
+  "version": "1.0.0",
+  "title": "مكتبة mqtt_house — مكتبة mqtt_house للغة APL للغة APL",
+  "description": "مكتبة mqtt_house للغة APL. كلمات عربية للغة APL تلف حزمة mqtt_house.",
+  "entry": "mqtt_house_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mqtt-house"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mqtt_house"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mqtt_house"
+}
